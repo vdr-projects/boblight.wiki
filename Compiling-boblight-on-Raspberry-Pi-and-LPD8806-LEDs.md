@@ -16,10 +16,9 @@ Objecive is to have a stand-alone boblight configuration without using arduino a
 
 # Wiring #
 Connect as explained on adafruit.com: http://learn.adafruit.com/light-painting-with-raspberry-pi/hardware
-<br>
-<br>
-<img src='http://boblight.googlecode.com/svn/wiki/diagram.png' />
-<br>
+
+![image](https://github.com/vdr-projects/boblight/assets/3519517/a27c4834-b608-47f3-a15b-29050601eadf)
+
 <h1>Installation</h1>
 
 1.<a href='http://learn.adafruit.com/adafruit-raspberry-pi-educational-linux-distro/occidentalis-v0-dot-2'>install Occidentalis v0.2</a>
