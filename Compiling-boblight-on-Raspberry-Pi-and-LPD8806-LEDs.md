@@ -1,5 +1,3 @@
-# Compiling boblight on Raspberry Pi and LPD8806 LEDs. #
-
 # Update #
 Since http://code.google.com/p/boblight/source/detail?r=459 this should also work for WS2801 led strips.
 
